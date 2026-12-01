@@ -22,3 +22,4 @@
 
 </div>
 <!-- badge-sync-1 -->
+<!-- badge-sync-2 -->
