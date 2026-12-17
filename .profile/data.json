@@ -1,8 +1,8 @@
 {
- "key": "edaa1dfe",
+ "key": "ba5bc2dd",
  "stars": 0,
- "contributions": 130,
- "repos": 5,
+ "contributions": 137,
+ "repos": 6,
  "followers": 2,
  "languages": [
   [
@@ -23,11 +23,11 @@
   ],
   [
    "QML",
-   562158
+   607378
   ],
   [
    "Python",
-   170845
+   193141
   ],
   [
    "CMake",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 13,
     "day": 17,
     "today": true
    },
@@ -145,6 +145,15 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "NuLL-Kernel",
+   "url": "https://github.com/SomeoneStoleMyFood/NuLL-Kernel",
+   "text": "Modified CachyOS kernel for NuLL Linux (LLVM ThinLTO, x86-64-v3, CONFIG_RUST=y)",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
   {
    "name": "NuLL",
    "url": "https://github.com/SomeoneStoleMyFood/NuLL",
