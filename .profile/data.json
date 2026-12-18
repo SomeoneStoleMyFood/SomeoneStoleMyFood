@@ -1,8 +1,8 @@
 {
- "key": "1957fe9e",
+ "key": "4eaeff09",
  "stars": 0,
- "contributions": 137,
- "repos": 6,
+ "contributions": 128,
+ "repos": 5,
  "followers": 2,
  "languages": [
   [
@@ -23,7 +23,7 @@
   ],
   [
    "QML",
-   607378
+   349012
   ],
   [
    "Python",
@@ -189,15 +189,6 @@
     "mintgram",
     "telegram"
    ]
-  },
-  {
-   "name": "Hyprdroid",
-   "url": "https://github.com/SomeoneStoleMyFood/Hyprdroid",
-   "text": "Dot-files for hyprland that transforming your desktop to android like",
-   "fork": false,
-   "stars": 0,
-   "language": "QML",
-   "topics": []
   },
   {
    "name": "SomeoneStoleMyFood",

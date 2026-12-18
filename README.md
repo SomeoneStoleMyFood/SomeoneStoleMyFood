@@ -8,8 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/SomeoneStoleMyFood/Hyprdroid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hyprdroid-dark.svg"><img src="assets/project-hyprdroid-light.svg" width="49%" alt="Hyprdroid"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak (like in the tiktok right?)"></picture>
